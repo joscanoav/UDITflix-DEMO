@@ -1,0 +1,28 @@
+# Variables de entorno: nunca se suben los .env reales, solo la plantilla de ejemplo.
+.env
+.env.*
+!.env.example
+
+# Copias de seguridad de la base de datos: son voluminosas y no deben versionarse.
+backups/
+*.dump
+*.sql.gz
+*.bak
+
+# Carpetas de compilación y artefactos generados: se regeneran con la build.
+target/
+build/
+.dart_tool/
+.gradle/
+
+# Configuración de IDE: es local de cada persona y no debe imponerse al equipo.
+.idea/
+.vscode/
+*.iml
+
+# Archivos del sistema operativo: ruido que no aporta al proyecto.
+Thumbs.db
+.DS_Store
+
+# Registros de ejecución: se generan en tiempo de ejecución.
+*.log
