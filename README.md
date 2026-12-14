@@ -16,6 +16,6 @@ Recorrido de la aplicación: Flutter → API REST Spring Boot → MySQL 8.4. El 
 
 ## Estado
 
-Fase 1 de 7: estructura inicial. Consulta el detalle en `docs/plan-de-fases.md`.
+Fase A en curso: A0 (estructura inicial) y A0.1 (ajuste de documentación) completadas. Plan completo en [docs/plan-de-fases.md](docs/plan-de-fases.md).
 
 > Aviso: este repositorio usa datos ficticios y no contiene credenciales.
