@@ -7,7 +7,7 @@ Este plan es una decisión propia de UDITflix-DEMO, no un requisito del proyecto
 | A0 | Estructura del repositorio (antigua Fase 1) | Completada |
 | A0.1 | Ajuste mínimo de la documentación al roadmap | Completada |
 | A1 | MySQL 8.4 local: esquema, datos ficticios, usuario administrador y usuario de la API (solo SELECT), recreación desde cero, protección básica y comprobación | Completada |
-| A2 | API REST Spring Boot: catálogo, detalle y búsqueda, pruebas unitarias, colección de Postman y documentación de endpoints | Pendiente |
+| A2 | API REST Spring Boot: catálogo, detalle y búsqueda, pruebas unitarias, colección de Postman y documentación de endpoints | Completada |
 | A3 | App Flutter: catálogo, ficha, navegación, carga, errores y falta de conexión | Pendiente |
 | A4 | Chat Java: servidor con hilos y dos clientes de prueba | Pendiente |
 | A5 | Cierre del producto DAM v1.0: puesta en marcha desde cero y documentación técnica | Pendiente |

@@ -1,0 +1,110 @@
+{
+  "info": {
+    "name": "UDITflix-DEMO · API REST A2",
+    "description": "Catálogo, detalle y búsqueda de la API de solo lectura de UDITflix-DEMO.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    }
+  ],
+  "item": [
+    {
+      "name": "Catálogo completo",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/contenidos",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "contenidos"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Filtro por tipo",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/contenidos?tipo=VIDEO",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "contenidos"],
+          "query": [{ "key": "tipo", "value": "VIDEO" }]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Filtro por género",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/contenidos?genero=Aventura",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "contenidos"],
+          "query": [{ "key": "genero", "value": "Aventura" }]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Búsqueda por título",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/contenidos?q=faro",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "contenidos"],
+          "query": [{ "key": "q", "value": "faro" }]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Detalle existente (vid-0001)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/contenidos/vid-0001",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "contenidos", "vid-0001"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Detalle inexistente",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/contenidos/no-existe",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "contenidos", "no-existe"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Tipo no válido",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/contenidos?tipo=SERIE",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "contenidos"],
+          "query": [{ "key": "tipo", "value": "SERIE" }]
+        }
+      },
+      "response": []
+    }
+  ]
+}
