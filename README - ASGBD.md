@@ -817,3 +817,14 @@ Administrar una base de datos no consiste solo en crear tablas y ejecutar consul
 - La información pueda recuperarse ante una incidencia.
 
 El objetivo final del Sprint 2 es trasladar estos procedimientos a la base de datos de vuestro propio proyecto, coordinando el trabajo con DAM y SAD.
+
+
+***NOTA*** : 
+export MYSQL_HOST="localhost"
+export MYSQL_PORT="3306"
+export MYSQL_DATABASE="uditflix"
+export DB_USER="uditflix_api"
+read -s -p "Contraseña de uditflix_api: " DB_PASSWORD; echo
+export DB_PASSWORD
+
+./mvnw spring-boot:run
