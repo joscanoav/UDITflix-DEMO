@@ -4,4 +4,7 @@
          to allow setting breakpoints, to provide hot reload, etc.
     -->
     <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- Solo para depuración: la demo usa HTTP sin cifrar en lugar de HTTPS.
+         Esta opción no afecta a la versión de producción. -->
+    <application android:usesCleartextTraffic="true" />
 </manifest>
